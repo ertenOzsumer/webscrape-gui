@@ -1,0 +1,13 @@
+/* Minimal style for Qt widgets */
+* { font-family: Inter, Segoe UI, system-ui, sans-serif; }
+QMainWindow { background: #0b0b0b; color: #e5e7eb; }
+QGroupBox { border: 1px solid #1f2937; border-radius: 8px; margin-top: 8px; }
+QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 4px; color: #93c5fd; }
+QPushButton { background: #2563eb; color: white; border: 0; padding: 8px 12px; border-radius: 8px; }
+QPushButton:disabled { background: #334155; }
+QLineEdit, QComboBox, QSpinBox { background: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 6px 8px; color: #e5e7eb; }
+QPlainTextEdit { background: #0b1220; border: 1px solid #1f2937; border-radius: 8px; color: #e5e7eb; }
+QTableView { background: #0b1220; border: 1px solid #1f2937; color: #e5e7eb; gridline-color: #1f2937; selection-background-color: #1e293b; }
+QHeaderView::section { background: #111827; color: #93c5fd; border: 0; padding: 6px; }
+QProgressBar { border: 1px solid #1f2937; border-radius: 8px; text-align: center; }
+QProgressBar::chunk { background-color: #22d3ee; border-radius: 8px; }
